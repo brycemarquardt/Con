@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZOLL R Series | OneStep Configuration</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f5f5;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+      }
+      h1 {
+        text-align: center;
+        color: #2c3e50;
+        margin-bottom: 40px;
+        border-bottom: 3px solid #3498db;
+        padding-bottom: 20px;
+      }
+      h2 {
+        color: #34495e;
+        margin-top: 40px;
+        margin-bottom: 20px;
+        padding-left: 10px;
+        border-left: 4px solid #3498db;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-bottom: 30px;
+        background-color: white;
+      }
+      th,
+      td {
+        padding: 6px 15px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+      /* Consistent column widths and centered text for data columns */
+      th:nth-child(2),
+      td:nth-child(2),
+      th:nth-child(3),
+      td:nth-child(3) {
+        width: 180px;
+        text-align: center;
+      }
+      th {
+        background-color: #f8f9fa;
+        font-weight: bold;
+        color: #2c3e50;
+        font-size: 18px;
+        padding: 12px 15px;
+      }
+      tr:nth-child(even) {
+        background-color: #f8f9fa;
+      }
+      tr:hover {
+        background-color: #e8f4fd;
+      }
+      .config-item {
+        font-weight: 500;
+        color: #2c3e50;
+        font-size: 18px;
+      }
+      .default-value,
+      .recommendation {
+        font-family: "Courier New", monospace;
+        background-color: #f1f1f1;
+        padding: 4px 8px;
+        border-radius: 3px;
+      }
+      .recommendation {
+        background-color: #d4edda;
+        color: #155724;
+      }
+      @media (max-width: 768px) {
+        .container {
+          padding: 15px;
+        }
+        th,
+        td {
+          padding: 8px 10px;
+          font-size: 14px;
+        }
+        /* Adjust column widths for mobile */
+        th:nth-child(2),
+        td:nth-child(2),
+        th:nth-child(3),
+        td:nth-child(3) {
+          width: 120px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>ZOLL R Series | OneStep Configuration</h1>
+
+      <h2>General Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Device Identifier</td>
+            <td class="default-value"></td>
+            <td class="recommendation"></td>
+          </tr>
+          <tr>
+            <td class="config-item">Configuration Mode Passcode</td>
+            <td class="default-value">00000000</td>
+            <td class="recommendation">00000000</td>
+          </tr>
+          <tr>
+            <td class="config-item">Code Markers</td>
+            <td class="default-value">Set/Review</td>
+            <td class="recommendation">Set/Review</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>ECG Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Notch Filter</td>
+            <td class="default-value">60 Hz</td>
+            <td class="recommendation">60 Hz</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display Lead on Power-Up</td>
+            <td class="default-value">PADDLES/PADS</td>
+            <td class="recommendation">PADDLES/PADS</td>
+          </tr>
+          <tr>
+            <td class="config-item">Frequency Response</td>
+            <td class="default-value">0.5-21 Hz</td>
+            <td class="recommendation">0.5-21 Hz</td>
+          </tr>
+          <tr>
+            <td class="config-item">Gain on Power-Up</td>
+            <td class="default-value">1 cm/mV</td>
+            <td class="recommendation">1.5 cm/mV</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Leads Off</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Pacer Detection</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display ECG Scale</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Audio Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">QRS Volume on Power-Up</td>
+            <td class="default-value">On</td>
+            <td class="recommendation">On</td>
+          </tr>
+          <tr>
+            <td class="config-item">Low Battery Tone</td>
+            <td class="default-value">5 Min</td>
+            <td class="recommendation">5 Min</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Corrective Voice Prompts</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Voice Prompt Volume (1 = MIN, 3 = MAX)</td>
+            <td class="default-value">2</td>
+            <td class="recommendation">3</td>
+          </tr>
+          <tr>
+            <td class="config-item">Silence Message Beeps</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Basic Defib Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Defib Default to Pads</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Basic Auto Energy Escalation</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Retain Sync After Defib</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Defib Hold Ready Time</td>
+            <td class="default-value">60 sec</td>
+            <td class="recommendation">60 sec</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Remote Sync</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Highlight Sync On/Off Softkey</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Advisory Defib Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Energy Level: Shock 1</td>
+            <td class="default-value">120 J</td>
+            <td class="recommendation">120 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Energy Level: Shock 2</td>
+            <td class="default-value">150 J</td>
+            <td class="recommendation">150 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Energy Level: Shock 3</td>
+            <td class="default-value">200 J</td>
+            <td class="recommendation">200 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Ped Energy Level: Shock 1</td>
+            <td class="default-value">50 J</td>
+            <td class="recommendation">50 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Ped Energy Level: Shock 2</td>
+            <td class="default-value">70 J</td>
+            <td class="recommendation">70 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Ped Energy Level: Shock 3</td>
+            <td class="default-value">85 J</td>
+            <td class="recommendation">85 J</td>
+          </tr>
+          <tr>
+            <td class="config-item">Auto Analyze</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Check Pulse Prompt</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Check Patient Prompt</td>
+            <td class="default-value">Check Patient</td>
+            <td class="recommendation">Check Patient</td>
+          </tr>
+          <tr>
+            <td class="config-item">Auto Charge in Advisory Mode</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Voice in Advisory Mode</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display "Do CPR" Message</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">CPR Msg After "No Shock Adv."</td>
+            <td class="default-value">Perform CPR</td>
+            <td class="recommendation">Perform CPR</td>
+          </tr>
+          <tr>
+            <td class="config-item">CPR Message After Shock</td>
+            <td class="default-value">Perform CPR</td>
+            <td class="recommendation">Perform CPR</td>
+          </tr>
+          <tr>
+            <td class="config-item">Stacked Shocks</td>
+            <td class="default-value">1</td>
+            <td class="recommendation">1</td>
+          </tr>
+          <tr>
+            <td class="config-item">Restart Analysis After CPR</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">CPR Interval</td>
+            <td class="default-value">2 Minutes</td>
+            <td class="recommendation">2 Minutes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Stop CPR Prompt</td>
+            <td class="default-value">None</td>
+            <td class="recommendation">AED Only</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>CPR Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Enable CPR Voice Prompts</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable CPR Display</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable CPR Dashboard</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display Release Bar</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable CPR Metronome</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Target CPR Depth</td>
+            <td class="default-value">2.0 inches</td>
+            <td class="recommendation">2.0 inches</td>
+          </tr>
+          <tr>
+            <td class="config-item">CPR Depth Units</td>
+            <td class="default-value">inches</td>
+            <td class="recommendation">inches</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display "Fully Release" Prompt</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display Filtered ECG as Top Trace</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Metronome Tone</td>
+            <td class="default-value">Standard</td>
+            <td class="recommendation">Alternate 1</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Pace Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Pace Rate Setting on Power-Up</td>
+            <td class="default-value">70 ppm</td>
+            <td class="recommendation">70 ppm</td>
+          </tr>
+          <tr>
+            <td class="config-item">Async/Fixed Softkey in Pace Mode</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Async or Fixed Pace Labels</td>
+            <td class="default-value">Async</td>
+            <td class="recommendation">Fixed</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Alarms Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Alarm Limits at Power Up</td>
+            <td class="default-value">Set/Review</td>
+            <td class="recommendation">Set/Review</td>
+          </tr>
+          <tr>
+            <td class="config-item">Alarms Active at Power Up</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Display Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Display Time</td>
+            <td class="default-value">Elapsed Time</td>
+            <td class="recommendation">Elapsed Time</td>
+          </tr>
+          <tr>
+            <td class="config-item">Select Trace 2 at Power Up</td>
+            <td class="default-value">Filtered ECG</td>
+            <td class="recommendation">Filtered ECG</td>
+          </tr>
+          <tr>
+            <td class="config-item">Select Trace 3 at Power Up</td>
+            <td class="default-value">Off</td>
+            <td class="recommendation">Off</td>
+          </tr>
+          <tr>
+            <td class="config-item">ECG Color</td>
+            <td class="default-value">Green</td>
+            <td class="recommendation">Green</td>
+          </tr>
+          <tr>
+            <td class="config-item">SPO2 Color</td>
+            <td class="default-value">Cyan</td>
+            <td class="recommendation">Cyan</td>
+          </tr>
+          <tr>
+            <td class="config-item">CPR Color</td>
+            <td class="default-value">Purple</td>
+            <td class="recommendation">Purple</td>
+          </tr>
+          <tr>
+            <td class="config-item">EtCO2 Color</td>
+            <td class="default-value">Yellow</td>
+            <td class="recommendation">Yellow</td>
+          </tr>
+          <tr>
+            <td class="config-item">NIBP Color</td>
+            <td class="default-value">White</td>
+            <td class="recommendation">White</td>
+          </tr>
+          <tr>
+            <td class="config-item">SPO2 at Power Up</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display Shock Count in Manual Mode</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Printer & Report Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Set Report Restart Delays</td>
+            <td class="default-value">6 Hours</td>
+            <td class="recommendation">6 Hours</td>
+          </tr>
+          <tr>
+            <td class="config-item">Auto Generate Strips</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Print 3 Leads When Leads Sel.</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Readiness Test Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Automatic Readiness Test</td>
+            <td class="default-value">Once a Day</td>
+            <td class="recommendation">Once a Day</td>
+          </tr>
+          <tr>
+            <td class="config-item">Readiness Test Time</td>
+            <td class="default-value">12:00 A.M.</td>
+            <td class="recommendation">3:00 A.M.</td>
+          </tr>
+          <tr>
+            <td class="config-item">Print Readiness Test Results</td>
+            <td class="default-value">Only If Fail</td>
+            <td class="recommendation">Only If Fail</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Readiness Test Audible Alert</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">One Step Padz Installed</td>
+            <td class="default-value">CPR/MwP/Complete</td>
+            <td class="recommendation">CPR/MwP/Complete</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>AED Mode Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Display ECG in AED Mode</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display HR in AED Mode</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Manual Confirm Enable</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Extra CPR Interval Before 1st Analysis</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">Duration of Extra CPR Interval</td>
+            <td class="default-value">2 Minutes</td>
+            <td class="recommendation">2 Minutes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Display Remaining CPR Timer</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>NIBP Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Blood Pressure Units</td>
+            <td class="default-value">mmHg</td>
+            <td class="recommendation">mmHg</td>
+          </tr>
+          <tr>
+            <td class="config-item">Trigger NIBP Meas on BP Alarm</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+          <tr>
+            <td class="config-item">Trigger NIBP Meas on HR Alarm</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">NIBP Auto Interval Default</td>
+            <td class="default-value">5 Min</td>
+            <td class="recommendation">5 Min</td>
+          </tr>
+          <tr>
+            <td class="config-item">Adult Initial Cuff Inflation</td>
+            <td class="default-value">160 mmHg</td>
+            <td class="recommendation">160 mmHg</td>
+          </tr>
+          <tr>
+            <td class="config-item">Pediatric Initial Cuff Inflation</td>
+            <td class="default-value">120 mmHg</td>
+            <td class="recommendation">120 mmHg</td>
+          </tr>
+          <tr>
+            <td class="config-item">Neonatal Initial Cuff Inflation</td>
+            <td class="default-value">90 mmHg</td>
+            <td class="recommendation">90 mmHg</td>
+          </tr>
+          <tr>
+            <td class="config-item">NIBP Patient Mode at Power Up</td>
+            <td class="default-value">Adult</td>
+            <td class="recommendation">Adult</td>
+          </tr>
+          <tr>
+            <td class="config-item">NIBP Button Press & Hold</td>
+            <td class="default-value">Auto</td>
+            <td class="recommendation">Auto</td>
+          </tr>
+          <tr>
+            <td class="config-item">Enable Motion Tolerance</td>
+            <td class="default-value">Yes</td>
+            <td class="recommendation">Yes</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>EtCO2 Settings</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Configuration Item</th>
+            <th>Default Value</th>
+            <th>ZOLL Team Rec's</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="config-item">Default EtCO2 Units</td>
+            <td class="default-value">mmHg</td>
+            <td class="recommendation">mmHg</td>
+          </tr>
+          <tr>
+            <td class="config-item">Displayed Zoom Level</td>
+            <td class="default-value">0-50</td>
+            <td class="recommendation">0-50</td>
+          </tr>
+          <tr>
+            <td class="config-item">Default EtCO2 Comp Setting</td>
+            <td class="default-value">None</td>
+            <td class="recommendation">O2</td>
+          </tr>
+          <tr>
+            <td class="config-item">Power Save Mode At Power Up</td>
+            <td class="default-value">No</td>
+            <td class="recommendation">No</td>
+          </tr>
+          <tr>
+            <td class="config-item">EtCO2 Average On Power Up</td>
+            <td class="default-value">10 secs</td>
+            <td class="recommendation">10 secs</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
